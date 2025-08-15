@@ -12,9 +12,9 @@ _________________________________
 from langgraph.graph import StateGraph
 
 from my_agent.nodes import exec_curl
-from my_agent.state import OverallState, InputState, OutputState
+from my_agent.state import OverallState
 
-builder = StateGraph(OverallState, input_schema=InputState, output_schema=OutputState)
+builder = StateGraph(OverallState)
 
 builder.add_node("network-test", exec_curl)
 
