@@ -9,17 +9,18 @@ _________________________________
 @ Description: 
 _________________________________
 """
-from pydantic import BaseModel
+from pydantic import BaseModel,Field
+from typing import TypedDict
+from typing_extensions import Annotated
+
+class OverallState(TypedDict):
+    curl: str = Annotated[str, "curl指令"]
+    result: str = Annotated[str, "curl执行结果"]
 
 
-class OverallState(BaseModel):
-    url: str
-    result: str
+class InputState(TypedDict):
+    curl: str = Annotated[str, "curl指令"]
 
 
-class InputState(BaseModel):
-    url: str
-
-
-class OutputState(BaseModel):
-    result: str
+class OutputState(TypedDict):
+    result: str = Annotated[str, "curl执行结果"]
