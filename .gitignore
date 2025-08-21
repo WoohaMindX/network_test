@@ -63,7 +63,7 @@ streamlit/
 *bak*
 commands.txt
 *mock*
-
+.langgraph_api/
 # 忽略所有 .ipynb 文件
 *.ipynb
 
